@@ -1,0 +1,35 @@
+{
+    "threshold": 0.5,
+    "target": "Accident_Severity",
+    "positive_class": "Severe",
+    "features": [
+        "Day_of_Week",
+        "Month",
+        "Hour",
+        "Junction_Control",
+        "Junction_Detail",
+        "Light_Conditions",
+        "Road_Surface_Conditions",
+        "Road_Type",
+        "Speed_limit",
+        "Urban_or_Rural_Area",
+        "Weather_Conditions",
+        "Vehicle_Type"
+    ],
+    "categorical_features": [
+        "Day_of_Week",
+        "Month",
+        "Junction_Control",
+        "Junction_Detail",
+        "Light_Conditions",
+        "Road_Surface_Conditions",
+        "Road_Type",
+        "Urban_or_Rural_Area",
+        "Weather_Conditions",
+        "Vehicle_Type"
+    ],
+    "numerical_features": [
+        "Hour",
+        "Speed_limit"
+    ]
+}

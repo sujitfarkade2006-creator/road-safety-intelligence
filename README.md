@@ -21,9 +21,35 @@ The app has six pages, chosen from the sidebar:
 | **Severity Prediction** | Enter accident conditions and get a predicted severity with a probability |
 | **Model Performance** | Accuracy, precision, recall, confusion matrix and feature importance |
 
+## Screenshots
+
+### Overview
+![Overview](screenshots/01-overview.png)
+
+![Severity distribution and accidents by day of week](screenshots/02-severity-and-days.png)
+
+### Time Analysis
+![Accidents by hour of day](screenshots/03-time-analysis.png)
+
+### Road Analysis
+![Accidents by junction type](screenshots/04-road-analysis.png)
+
+### Environmental Analysis
+![Accidents and severe rate by lighting conditions](screenshots/05-environmental-analysis.png)
+
+### Severity Prediction
+![Prediction inputs](screenshots/06-prediction-inputs.png)
+
+![Prediction result](screenshots/07-prediction-result.png)
+
+### Model Performance
+![Confusion matrix](screenshots/08-confusion-matrix.png)
+
+---
+
 ## Dataset
 
-- About **308,000** accident records covering **2021 and 2022**
+- About **308,000** UK road accident records covering **2021 and 2022**
 - Each record has the date and time, road and junction details, speed limit, weather, lighting, road surface, and vehicle type
 - Severity is recorded as Slight, Serious or Fatal
 
@@ -88,4 +114,4 @@ road-safety-intelligence/
 
 ## Author
 
-Built by Sujit Farkade.
+Built by YOUR NAME (replace this line).
